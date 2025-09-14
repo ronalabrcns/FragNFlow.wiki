@@ -1,8 +1,12 @@
-# Welcome to the FragNFlow wiki!
+<img width="200" alt="2025-09-14 22_04_01-FragFlow-subway-02_PNG" src="https://github.com/user-attachments/assets/6f7c9270-a433-4177-855e-742fb15a6004" />
+
+# Welcome to the FragNFlow wiki! 
 
 On this page he users can find a minimal working example of a dataset analysed by the Frag'n'Flow pipeline.\
 
-_For installation and full documentation, see the README file of this repository!_
+_For installation and full documentation, see the [README](https://github.com/ronalabrcns/FragNFlow) file of this repository!_
+
+
 
 ## 1. Data Access
 **Data**: Label-free quantification (LFQ) based DDA proteomics data of Fragile X Syndrome (FXS) patients ([Utami _et al._ 2020](https://doi.org/10.1016/j.biopsych.2020.05.005)).\
@@ -68,7 +72,39 @@ During the analysis, Frag'n'Flow will generate all necessary input files for Fra
 
 <img width="500"  alt="2025-09-14 20_55_51-response_to_reviewers_03 - Word" src="https://github.com/user-attachments/assets/6b281c81-625b-4729-a098-e7636dc92b4b" />
 
-E.g. To follow the processes, meta files and logs, enter the folder work/25/88d1e6* for the FragPipe analysis.
+E.g. To follow the processes, meta files and logs, enter the folder _work/25/88d1e6*_ for the FragPipe analysis.
+
+Folder structure of a typical Nextflow project:
+```
+my_project/
+├── my_config_file.config
+├── input_data/
+│ └── *.raw files
+├── work/
+│ ├── 24/
+│ ├── ea/
+│ ├── 12/
+│ └── 39/
+│ └── 123456hexafeab/
+│ └── .command.log
+├── data/
+│ ├── database/
+│ ├── manifest/
+│ └── workflow/
+└── output/
+├── fragpipe/
+└── fp_analyst/
+```
+
+## 7. Examine results
+<img width="450" alt="2025-09-14 21_34_52-response_to_reviewers_03 - Worddone" src="https://github.com/user-attachments/assets/c9e6d2c1-81a3-4172-bdec-59b2aae98b7f" />
+\
+If all processes finished sucessfully, we can look at the output folder to see: (A) The analysed result files from FragPipe and (B) The differential expression data and report\
+
+<img width="500" alt="2025-09-14 22_22_19-FragPipe-Analyst Report" src="https://github.com/user-attachments/assets/0fbab3d1-799b-4a4e-8f46-37dccae9db30" />\
+
+<img width="500" alt="2025-09-14 22_22_38-FragPipe-Analyst Report" src="https://github.com/user-attachments/assets/5aad20d5-4ef6-4600-96c6-9354a32b29d1" />
+
 
 ## 2. Analysis
 After data download users can start Frag'n'Flow in multiple ways:\
