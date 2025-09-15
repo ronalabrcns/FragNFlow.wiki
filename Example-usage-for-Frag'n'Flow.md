@@ -28,7 +28,7 @@ Download and save the raw files into a project folder (4 FXS - 4 Control samples
 > Please always follow the [naming convensions](https://github.com/ronalabrcns/FragNFlow?tab=readme-ov-file#1-preparing-input-files) for each project.
 
 ## 3. Reference proteome
-In Frag'n'Flow, users can provide reference path to the downloaded *fasta* files OR provide the UniProt accession number for automatic download. After that the pipeline recongizes if decoy sequences and common contaminants are added or not and adds to the database if necessary.
+In Frag'n'Flow, users can provide reference path to the downloaded *fasta* files OR provide the UniProt accession number for automatic download. After that the pipeline recongizes if decoy sequences and common contaminants are added or not and adds to the database if necessary. Here we are using the human reference proteome [UP000005640](https://www.uniprot.org/proteomes/UP000005640).
 
 ## 3. Generate *config* file
 Before starting the analysis, a custom config file has to be prepared. Generate a *.config extension file and provide the minimal required parameters, as so:
@@ -86,7 +86,7 @@ my_project/
 │ ├── 12/
 │ └── 39/
 │ └── 123456hexafeab/
-│ └── .command.log
+│ └── .command.log 🟢
 ├── data/
 │ ├── database/
 │ ├── manifest/
@@ -97,46 +97,15 @@ my_project/
 ```
 
 ## 7. Examine results
+
 <img width="450" alt="2025-09-14 21_34_52-response_to_reviewers_03 - Worddone" src="https://github.com/user-attachments/assets/c9e6d2c1-81a3-4172-bdec-59b2aae98b7f" />
-\
-If all processes finished sucessfully, we can look at the output folder to see: (A) The analysed result files from FragPipe and (B) The differential expression data and report\
+
+If all processes finished sucessfully, we can look at the output folder to see: (A) The analysed result files from FragPipe and (B) The differential expression data and report
 
 <img width="500" alt="2025-09-14 22_22_19-FragPipe-Analyst Report" src="https://github.com/user-attachments/assets/0fbab3d1-799b-4a4e-8f46-37dccae9db30" />\
 
 <img width="500" alt="2025-09-14 22_22_38-FragPipe-Analyst Report" src="https://github.com/user-attachments/assets/5aad20d5-4ef6-4600-96c6-9354a32b29d1" />
 
+The fp_analyst output folder contains a generated _pdf_ report with the results and plots from FragPipe-Analyst, and an _output.csv_ file containing the resulting table of the differential protein expression analysis. These can be further analysed and visualized with the users favourite statistical package.
 
-## 2. Analysis
-After data download users can start Frag'n'Flow in multiple ways:\
-**A. **
-Run Without Config File
-```nextflow run ronalabrcns/FragNFlow \
---input_folder "./data" \
---workflow "LFQ-MBR" \
---mode "DDA" \
---fasta_file "UP000005640" \
---ram 8 \
---threads 4```
-
-B.
-Run with config file:
-
-
-
-Standalone MS Conversion
-nextflow run ronalabrcns/FragNFlow \
-    --input_folder "./data" \
-    --disable_fragpipe true \
-    --disable_fp_analyst true
-
-
-
-
-
-
-
-
-
-
-
-
+> For further details, please follow the Frag'n'Flow documentation page. Also, the [Nextflow](https://www.nextflow.io/docs/latest/index.html) tutorial site and [FragPipe](https://fragpipe.nesvilab.org/docs/tutorial_fragpipe.html)'s detailed documentation can greatly help with any upcomming issues.
