@@ -2,9 +2,9 @@
 
 # Welcome to the FragNFlow wiki! 
 
-On this page he users can find a minimal working example of a dataset analysed by the Frag'n'Flow pipeline.\
+On this page he users can find a minimal working example of a dataset analysed by the Frag'n'Flow pipeline.
 
-_For installation and full documentation, see the [README](https://github.com/ronalabrcns/FragNFlow) file of this repository!_
+> _For installation and full documentation, see the [README](https://github.com/ronalabrcns/FragNFlow) file of this repository!_
 
 
 
