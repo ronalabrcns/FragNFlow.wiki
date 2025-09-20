@@ -59,7 +59,14 @@ process {
     cpus = 16
   }
 }
+//Container engine
+singularity {
+  enabled = true
+}
 ```
+
+> To change the container engine based on your system, refer to the [Frag'n'Flow Documentation](https://github.com/ronalabrcns/FragNFlow/blob/main/README.md#3-running-fragnflow) or [Nextflow's Container](https://nextflow.io/docs/latest/container.html#) options!
+
 ## 4. Run Frag'n'Flow pipeline
 ```
 run ronalabrcns/FragNFlow -c my_config_file.config
